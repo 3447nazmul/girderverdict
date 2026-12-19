@@ -2,7 +2,7 @@
 
 ![girderverdict demo](examples/demo.png)
 
-Span and loads in, textbook-clean SFD/BMD/deflection picture and numbers out. One tiny pure-Rust binary (450 KB, zero crates,
+Span and loads in, textbook-clean SFD/BMD/deflection picture and numbers out. One tiny pure-Rust binary (461 KB, zero crates,
 no downloads, works offline): JSON spec in, picture + JSON verdict out.
 Built for AI agents first — CLI, MCP server and agent skill included —
 and equally usable by a human in a terminal.
